@@ -23,11 +23,39 @@ I work on **compilers, retrieval systems, and applied machine learning**. At **I
 
 ### [GPT-2 & T5 Review Summarization](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107)
 
-Can a model write a better review title than the first 16 words of the review? On **512 fresh test reviews**, both models beat that baseline on ROUGE-L F1. The paired analysis found no clear winner between GPT-2 and T5-small.
+I built a reproducible pipeline to fine-tune and compare **GPT-2 and T5-small on 6,000 Amazon Fine Food Reviews**. I tested whether the models could write titles that matched the original review titles while preserving details a shopper would care about.
+
+On **512 held-out reviews**, both models scored higher on ROUGE-L F1 than a baseline that copied the first 16 words. The paired analysis found no clear winner between GPT-2 and T5-small.
 
 [![Test ROUGE-L F1 on 512 reviews. GPT-2 scored 0.1275, T5-small 0.1255, and lead-16 0.0974.](./assets/projects/review-benchmark.svg)](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/blob/main/results/t5-comparison/REPORT.md)
 
-I fine-tuned both models on **6,000 Amazon Fine Food Reviews** with summary-only loss, duplicate-aware splits, and 512 validation reviews. The experiment includes reloadable checkpoints, **22 passing offline tests**, and paired ROUGE analysis. In a **24-review audit**, both models often missed product details.
+> **Where title overlap fell short**
+>
+> A reviewer praised a Torani syrup **pump** for dispensing the right amount. Both models wrote “Great syrup.” They kept the positive sentiment and changed the product.
+
+#### Engineering challenges and how I handled them
+
+| Challenge | What I built or tested |
+| --- | --- |
+| Repeated reviews could inflate scores | I excluded **7,453 previously used rows** and screened full reviews and model inputs for duplicates. The filter caught **10 exact duplicates** while building the new test set. |
+| Different tokenizers could give one model more context | I fed both models the same review text, checked T5 for silent truncation, and computed training loss only on the target summary tokens. |
+| A higher ROUGE score could hide factual errors | Before generating test predictions, I defined a rubric covering **48 facts across 24 reviews**. The audit also checked **111 generated claims** against the source text. |
+
+**What the audit showed.** GPT-2 preserved **0 of 48** selected facts, T5-small preserved **4**, and the longer baseline preserved **20**. This was a small, single-agent audit without independent review, and the outputs differed in length.
+
+**What I’d try next.** Train on titles that name the product and a specific attribute, then compare how many details survive at similar output lengths on a new test set.
+
+<details>
+<summary><strong>Training decisions, statistical checks, and reproducibility</strong></summary>
+
+- **Training on a laptop GPU.** Both models saw the same training examples over two epochs and 750 optimizer steps. T5-small trained in about **6.4 minutes** on an RTX 4050 Laptop GPU using BF16 mixed precision.
+- **Choosing how to generate titles.** I used **512 validation reviews** to select the T5 checkpoint and decoding strategy. Greedy decoding scored **0.1347** ROUGE-L F1 versus **0.1311** for four-beam search, so I kept greedy decoding for the final test.
+- **Checking the apparent lead.** I used **2,000 paired bootstrap resamples**. The 95% interval for the T5-minus-GPT-2 difference ran from **−0.0196 to +0.0156**. It included zero, and each model had only one training run.
+- **Making the run repeatable.** I saved the split manifest and reloadable checkpoints, verified T5 checkpoint hashes, and added safeguards so interrupted evaluation can resume only with matching inputs and configuration. The project has **22 passing offline tests**.
+
+[Inspect the audit annotations](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/blob/main/results/t5-comparison/audit_annotations.json) · [View the split manifest](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/blob/main/results/t5-comparison/protocol/manifest.json)
+
+</details>
 
 `Python` `PyTorch` `Hugging Face` `GPT-2` `T5`
 
