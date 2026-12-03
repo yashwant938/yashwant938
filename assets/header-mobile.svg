@@ -1,88 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="460" viewBox="0 0 600 460" role="img" aria-labelledby="title desc">
-  <title id="title">Yashwant — Systems × GenAI × Web</title>
-  <desc id="desc">Software engineer building across C++17 and Linux systems, LLVM open source, retrieval-backed Generative AI, applied ML, and full-stack web applications.</desc>
-  <defs>
-    <pattern id="studio-grid-m" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#161B24" stroke-width="1"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440" role="img" aria-labelledby="title">
+<title id="title">Yashwant Singh Rana · Software engineer · Compilers and applied AI</title>
+<defs>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.15" fill="#8496ac" opacity=".25"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101720"/><stop offset="1" stop-color="#172333"/></linearGradient>
+ <linearGradient id="hot" x2=".9" y2=".5"><stop stop-color="#ffb68c"/><stop offset="1" stop-color="#ff5767"/></linearGradient>
+ <linearGradient id="cool" x2=".8" y2="1"><stop stop-color="#b9ffed"/><stop offset="1" stop-color="#29b7b0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#ff705c" stop-opacity=".20"/><stop offset="1" stop-color="#ff705c" stop-opacity="0"/></radialGradient>
+ <clipPath id="frame"><rect width="660" height="440" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="Segoe UI, Arial, sans-serif" fill="#f8f4e9">
+<rect width="100%" height="100%" fill="url(#bg)"/><rect width="100%" height="100%" fill="url(#dots)"/>
+<text x="38" y="59" font-size="20" font-weight="700" letter-spacing="3" fill="#7ee2cc" font-family="Consolas, monospace">SOFTWARE ENGINEER</text>
+<text x="38" y="145" font-size="72" font-weight="600" letter-spacing="-3" fill="#faf5ec">Yashwant</text>
+<text x="38" y="215" font-size="63" font-weight="600" letter-spacing="-2" fill="#faf5ec">Singh Rana</text>
+<g transform="translate(504 139) scale(.62)"><style>
+@media (prefers-reduced-motion:no-preference){.pulse{animation:flow 5s linear infinite}@keyframes flow{to{stroke-dashoffset:-296}}}
+</style><circle r="236" fill="url(#halo)"/><path d="M-58 24 l-107 -54 h-23 l-55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M-58 24 l-107 -54 h-23 l-55 -28" fill="none" stroke="#77e0cc" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="0"/>
+<path d="M-58 38 l-107 -54 h-28 l-55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M-58 38 l-107 -54 h-28 l-55 -28" fill="none" stroke="#ff876e" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="43"/>
+<path d="M-58 52 l-107 -54 h-33 l-55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M-58 52 l-107 -54 h-33 l-55 -28" fill="none" stroke="#77e0cc" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="86"/>
+<path d="M-58 66 l-107 -54 h-38 l-55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M-58 66 l-107 -54 h-38 l-55 -28" fill="none" stroke="#ff876e" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="129"/>
+<path d="M-58 80 l-107 -54 h-43 l-55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M-58 80 l-107 -54 h-43 l-55 -28" fill="none" stroke="#77e0cc" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="172"/>
+<path d="M-58 94 l-107 -54 h-48 l-55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M-58 94 l-107 -54 h-48 l-55 -28" fill="none" stroke="#ff876e" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="215"/>
+<path d="M-58 108 l-107 -54 h-53 l-55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M-58 108 l-107 -54 h-53 l-55 -28" fill="none" stroke="#77e0cc" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="258"/>
+<path d="M58 24 l107 -54 h23 l55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M58 24 l107 -54 h23 l55 -28" fill="none" stroke="#77e0cc" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="0"/>
+<path d="M58 38 l107 -54 h28 l55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M58 38 l107 -54 h28 l55 -28" fill="none" stroke="#ff876e" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="43"/>
+<path d="M58 52 l107 -54 h33 l55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M58 52 l107 -54 h33 l55 -28" fill="none" stroke="#77e0cc" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="86"/>
+<path d="M58 66 l107 -54 h38 l55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M58 66 l107 -54 h38 l55 -28" fill="none" stroke="#ff876e" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="129"/>
+<path d="M58 80 l107 -54 h43 l55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M58 80 l107 -54 h43 l55 -28" fill="none" stroke="#77e0cc" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="172"/>
+<path d="M58 94 l107 -54 h48 l55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M58 94 l107 -54 h48 l55 -28" fill="none" stroke="#ff876e" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="215"/>
+<path d="M58 108 l107 -54 h53 l55 -28" fill="none" stroke="#466374" stroke-width="1.6" />
+<path d="M58 108 l107 -54 h53 l55 -28" fill="none" stroke="#77e0cc" stroke-width="2.5" class="pulse" stroke-dasharray="14 282" stroke-dashoffset="258"/>
+<g transform="translate(0 58)"><path d="M-150 0 0 -75 150 0 0 75Z" fill="#213746" stroke="#597686" stroke-width="2" />
+<path d="M-150 0 0 75v15L-150 15Z" fill="#18222f" stroke="#597686" stroke-width="1" />
+<path d="M150 0 0 75v15L150 15Z" fill="#101720" stroke="#597686" stroke-width="1" />
+</g>
+<path d="M-130 28.0l140 -70 M10 88.0l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<path d="M-115 35.5l140 -70 M25 80.5l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<path d="M-100 43.0l140 -70 M40 73.0l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<path d="M-85 50.5l140 -70 M55 65.5l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<path d="M-70 58.0l140 -70 M70 58.0l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<path d="M-55 65.5l140 -70 M85 50.5l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<path d="M-40 73.0l140 -70 M100 43.0l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<path d="M-25 80.5l140 -70 M115 35.5l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<path d="M-10 88.0l140 -70 M130 28.0l-140 -70" fill="none" stroke="#47606b" stroke-width="1" />
+<g transform="translate(0 28)"><path d="M-126 0 0 -63 126 0 0 63Z" fill="url(#cool)" stroke="#9ef3da" stroke-width="2" />
+<path d="M-126 0 0 63v13L-126 13Z" fill="#368e89" stroke="#9ef3da" stroke-width="1" />
+<path d="M126 0 0 63v13L126 13Z" fill="#12625f" stroke="#9ef3da" stroke-width="1" />
+</g>
+<g transform="translate(0 5)"><path d="M-119 0 0 -59 119 0 0 59Z" fill="#192332" stroke="#7a899b" stroke-width="2" />
+<path d="M-119 0 0 59v13L-119 13Z" fill="#333950" stroke="#7a899b" stroke-width="1" />
+<path d="M119 0 0 59v13L119 13Z" fill="#20283c" stroke="#7a899b" stroke-width="1" />
+</g>
+<path d="M-12 65v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M12 65v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M-24 59v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M24 59v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M-36 53v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M36 53v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M-48 47v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M48 47v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M-60 41v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M60 41v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M-72 35v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M72 35v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M-84 29v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M84 29v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M-96 23v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M96 23v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M-108 17v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<path d="M108 17v6" fill="none" stroke="#ffca82" stroke-width="5" />
+<g transform="translate(0 -36)"><path d="M-119 0 0 -59 119 0 0 59Z" fill="url(#hot)" stroke="#ffac85" stroke-width="2" />
+<path d="M-119 0 0 59v17L-119 17Z" fill="#d94d48" stroke="#ffac85" stroke-width="1" />
+<path d="M119 0 0 59v17L119 17Z" fill="#97354a" stroke="#ffac85" stroke-width="1" />
+</g>
+<path d="M-61 -42 -42 -52 0 -32 42 -52 61 -42 14 -18 14 1 0 8 -14 1 -14 -18Z" fill="#171d2a" stroke="none" stroke-width="1" />
+<path d="M-169 -80h12m-6 -6v12" fill="none" stroke="#91a5b5" stroke-width="2" />
+<path d="M141 -103h12m-6 -6v12" fill="none" stroke="#91a5b5" stroke-width="2" />
+<path d="M169 93h12m-6 -6v12" fill="none" stroke="#91a5b5" stroke-width="2" />
+<path d="M-183 115h12m-6 -6v12" fill="none" stroke="#91a5b5" stroke-width="2" />
+</g><text x="38" y="314" font-size="38" font-weight="500" letter-spacing="0" fill="#faf5ec">Compilers and applied AI</text>
+<text x="38" y="380" font-size="23" font-weight="500" letter-spacing="0" fill="#ffab91" font-family="Consolas, monospace">C++   /   LLVM   /   Python   /   ML</text>
 
-  <!-- Deep Obsidian Studio Canvas -->
-  <rect x="1" y="1" width="598" height="458" rx="14" fill="#0B0E14" stroke="#252C3A" stroke-width="2"/>
-  <rect x="2" y="2" width="596" height="456" rx="13" fill="url(#studio-grid-m)"/>
-
-  <!-- Top Hero -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
-    <rect x="32" y="28" width="336" height="24" rx="12" fill="#131822" stroke="#273042"/>
-    <circle cx="46" cy="40" r="3.5" fill="#34D399"/>
-    <text x="58" y="44" fill="#CBD5E1" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.1">ENGINEER · OPEN SOURCE · LIVE MCP EDGE</text>
-
-    <text x="32" y="102" fill="#F8FAFC" font-size="48" font-weight="800" letter-spacing="-1.6">Yashwant</text>
-    <text x="32" y="140" font-size="26" font-weight="700" letter-spacing="-0.6">
-      <tspan fill="#60A5FA">Systems</tspan>
-      <tspan fill="#475569"> × </tspan>
-      <tspan fill="#E5A93C">GenAI</tspan>
-      <tspan fill="#475569"> × </tspan>
-      <tspan fill="#34D399">Edge</tspan>
-    </text>
-
-    <text x="32" y="170" fill="#94A3B8" font-size="14">From LLVM linkers to deterministic MCP agents.</text>
-    <text x="32" y="191" fill="#64748B" font-size="13">Ex-IBM India Software Labs (Z Compiler) · M.Tech CSE @ IIIT Delhi</text>
-  </g>
-
-  <!-- Bottom Precision Circuit Hub -->
-  <g transform="translate(32, 210)">
-    <rect x="0" y="0" width="536" height="222" rx="10" fill="#10141D" stroke="#252D3D" stroke-width="1.5"/>
-
-    <!-- Circuit Traces -->
-    <g fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 206 58 H 236 L 268 102" stroke="#60A5FA" opacity="0.65"/>
-      <path d="M 206 148 H 236 L 268 102" stroke="#2DD4BF" opacity="0.65"/>
-      <path d="M 330 58 H 300 L 268 102" stroke="#E5A93C" opacity="0.65"/>
-      <path d="M 330 148 H 300 L 268 102" stroke="#34D399" opacity="0.65"/>
-      <circle cx="268" cy="102" r="42" stroke="#334155" stroke-dasharray="3 5"/>
-    </g>
-
-    <!-- Node 01 -->
-    <g transform="translate(18, 20)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
-      <rect x="0" y="0" width="188" height="74" rx="7" fill="#151B28" stroke="#2E4057"/>
-      <rect x="0" y="0" width="4" height="74" rx="2" fill="#60A5FA"/>
-      <text x="14" y="20" fill="#60A5FA" font-family="Consolas, monospace" font-size="9.5" font-weight="700">01 · CORE SYSTEMS</text>
-      <text x="14" y="42" fill="#F8FAFC" font-size="14.5" font-weight="700">C++17 &amp; Linux</text>
-      <text x="14" y="60" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">std::thread · GDB</text>
-    </g>
-
-    <!-- Node 02 -->
-    <g transform="translate(18, 110)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
-      <rect x="0" y="0" width="188" height="74" rx="7" fill="#151B28" stroke="#234E52"/>
-      <rect x="0" y="0" width="4" height="74" rx="2" fill="#2DD4BF"/>
-      <text x="14" y="20" fill="#2DD4BF" font-family="Consolas, monospace" font-size="9.5" font-weight="700">02 · OPEN SOURCE</text>
-      <text x="14" y="42" fill="#F8FAFC" font-size="14.5" font-weight="700">LLVM &amp; Tooling</text>
-      <text x="14" y="60" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">C++ · CMake · lit</text>
-    </g>
-
-    <!-- Node 03 -->
-    <g transform="translate(330, 20)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
-      <rect x="0" y="0" width="188" height="74" rx="7" fill="#151B28" stroke="#5B4324"/>
-      <rect x="0" y="0" width="4" height="74" rx="2" fill="#E5A93C"/>
-      <text x="14" y="20" fill="#E5A93C" font-family="Consolas, monospace" font-size="9.5" font-weight="700">03 · GENERATIVE AI</text>
-      <text x="14" y="42" fill="#F8FAFC" font-size="14.5" font-weight="700">RAG &amp; LLM Apps</text>
-      <text x="14" y="60" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">BM25 · MiniLM · MCP</text>
-    </g>
-
-    <!-- Node 04 -->
-    <g transform="translate(330, 110)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
-      <rect x="0" y="0" width="188" height="74" rx="7" fill="#151B28" stroke="#1E4E3A"/>
-      <rect x="0" y="0" width="4" height="74" rx="2" fill="#34D399"/>
-      <text x="14" y="20" fill="#34D399" font-family="Consolas, monospace" font-size="9.5" font-weight="700">04 · EDGE &amp; DISTRIBUTED</text>
-      <text x="14" y="42" fill="#F8FAFC" font-size="14.5" font-weight="700">HLD · Workers</text>
-      <text x="14" y="60" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">Workers · React · TS</text>
-    </g>
-
-    <!-- Central Core Badge -->
-    <circle cx="268" cy="102" r="26" fill="#0B0E14" stroke="#475569" stroke-width="1.8"/>
-    <text x="268" y="108" fill="#F8FAFC" font-family="Consolas, monospace" font-size="16" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
-
-    <text x="268" y="206" fill="#94A3B8" font-family="Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.6" text-anchor="middle">REPRODUCE · BUILD · VERIFY · SHIP</text>
-  </g>
-</svg>
+</g></svg>

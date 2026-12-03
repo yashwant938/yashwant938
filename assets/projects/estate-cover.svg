@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="300" viewBox="0 0 730 300" role="img" aria-labelledby="title">
+<title id="title">Real Estate Aggregator · Isometric apartment building</title>
+<defs>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.15" fill="#8496ac" opacity=".25"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101720"/><stop offset="1" stop-color="#172333"/></linearGradient>
+ <linearGradient id="hot" x2=".9" y2=".5"><stop stop-color="#ffb68c"/><stop offset="1" stop-color="#ff5767"/></linearGradient>
+ <linearGradient id="cool" x2=".8" y2="1"><stop stop-color="#b9ffed"/><stop offset="1" stop-color="#29b7b0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#ff705c" stop-opacity=".20"/><stop offset="1" stop-color="#ff705c" stop-opacity="0"/></radialGradient>
+ <clipPath id="frame"><rect width="730" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="Segoe UI, Arial, sans-serif" fill="#f8f4e9">
+<rect width="100%" height="100%" fill="url(#bg)"/><rect width="100%" height="100%" fill="url(#dots)"/>
+<path d="M0 75 450 300M0 225 450 0M280 0 730 225M280 300 730 75" fill="none" stroke="#395164" stroke-width="2" />
+<g transform="translate(365 196)"><g transform="translate(0 0)"><path d="M-188 0 0 -94 188 0 0 94Z" fill="#354754" stroke="#648198" stroke-width="2" />
+<path d="M-188 0 0 94v12L-188 12Z" fill="#283344" stroke="#648198" stroke-width="1" />
+<path d="M188 0 0 94v12L188 12Z" fill="#111b28" stroke="#648198" stroke-width="1" />
+</g>
+<g transform="translate(0 -60)"><path d="M-127 0 0 -63 127 0 0 63Z" fill="#ffc7a0" stroke="#261f2a" stroke-width="2" />
+<path d="M-127 0 0 63v48L-127 48Z" fill="#edd3b2" stroke="#261f2a" stroke-width="1" />
+<path d="M127 0 0 63v48L127 48Z" fill="#b15d52" stroke="#261f2a" stroke-width="1" />
+</g>
+<path d="M-13 -2.0l-26 -13v31l26 13Z" fill="#1b3543" stroke="#2e2932" stroke-width="2" />
+<path d="M13 -2.0l26 -13v31l-26 13Z" fill="#1b3543" stroke="#2e2932" stroke-width="2" />
+<path d="M-52 -21.5l-26 -13v31l26 13Z" fill="#ffbb76" stroke="#2e2932" stroke-width="2" />
+<path d="M52 -21.5l26 -13v31l-26 13Z" fill="#ffbb76" stroke="#2e2932" stroke-width="2" />
+<path d="M-91 -41.0l-26 -13v31l26 13Z" fill="#1b3543" stroke="#2e2932" stroke-width="2" />
+<path d="M91 -41.0l26 -13v31l-26 13Z" fill="#1b3543" stroke="#2e2932" stroke-width="2" />
+<g transform="translate(0 -67)"><path d="M-139 0 0 -69 139 0 0 69Z" fill="url(#hot)" stroke="#ffad92" stroke-width="2" />
+<path d="M-139 0 0 69v8L-139 8Z" fill="#ff957c" stroke="#ffad92" stroke-width="1" />
+<path d="M139 0 0 69v8L139 8Z" fill="#b53d48" stroke="#ffad92" stroke-width="1" />
+</g>
+<g transform="translate(0 -114)"><path d="M-127 0 0 -63 127 0 0 63Z" fill="#ffc7a0" stroke="#261f2a" stroke-width="2" />
+<path d="M-127 0 0 63v48L-127 48Z" fill="#edd3b2" stroke="#261f2a" stroke-width="1" />
+<path d="M127 0 0 63v48L127 48Z" fill="#b15d52" stroke="#261f2a" stroke-width="1" />
+</g>
+<path d="M-13 -56.0l-26 -13v31l26 13Z" fill="#1b3543" stroke="#2e2932" stroke-width="2" />
+<path d="M13 -56.0l26 -13v31l-26 13Z" fill="#1b3543" stroke="#2e2932" stroke-width="2" />
+<path d="M-52 -75.5l-26 -13v31l26 13Z" fill="#ffbb76" stroke="#2e2932" stroke-width="2" />
+<path d="M52 -75.5l26 -13v31l-26 13Z" fill="#ffbb76" stroke="#2e2932" stroke-width="2" />
+<path d="M-91 -95.0l-26 -13v31l26 13Z" fill="#1b3543" stroke="#2e2932" stroke-width="2" />
+<path d="M91 -95.0l26 -13v31l-26 13Z" fill="#1b3543" stroke="#2e2932" stroke-width="2" />
+<g transform="translate(0 -121)"><path d="M-139 0 0 -69 139 0 0 69Z" fill="url(#hot)" stroke="#ffad92" stroke-width="2" />
+<path d="M-139 0 0 69v8L-139 8Z" fill="#ff957c" stroke="#ffad92" stroke-width="1" />
+<path d="M139 0 0 69v8L139 8Z" fill="#b53d48" stroke="#ffad92" stroke-width="1" />
+</g>
+<g transform="translate(0 -139)"><path d="M-66 0 0 -33 66 0 0 33Z" fill="#fed4a1" stroke="#ffb591" stroke-width="2" />
+<path d="M-66 0 0 33v15L-66 15Z" fill="#f99776" stroke="#ffb591" stroke-width="1" />
+<path d="M66 0 0 33v15L66 15Z" fill="#bb514b" stroke="#ffb591" stroke-width="1" />
+</g>
+<path d="M-156 -7v-31" fill="none" stroke="#d7bb92" stroke-width="5" />
+<ellipse cx="-156" cy="-47" rx="15" ry="29" fill="url(#cool)"/><path d="M154 0v-31" fill="none" stroke="#d7bb92" stroke-width="5" />
+<ellipse cx="154" cy="-40" rx="15" ry="29" fill="url(#cool)"/><path d="M112 26v-31" fill="none" stroke="#d7bb92" stroke-width="5" />
+<ellipse cx="112" cy="-14" rx="15" ry="29" fill="url(#cool)"/><path d="M-123 22v-31" fill="none" stroke="#d7bb92" stroke-width="5" />
+<ellipse cx="-123" cy="-18" rx="15" ry="29" fill="url(#cool)"/></g>
+</g></svg>
