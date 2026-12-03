@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title desc">
+  <title id="title">Review summarization · Test ROUGE-L F1</title>
+  <desc id="desc">On 512 test reviews GPT-2 scored 0.1275, T5-small 0.1255 and lead-16 0.0974. Bar lengths start at zero.</desc>
+  <rect width="960" height="236" rx="18" fill="#0d1117"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f0f6fc">
+    <text x="34" y="43" font-size="25" font-weight="700">ROUGE-L F1</text>
+    <text x="924" y="43" text-anchor="end" font-size="22" fill="#bac4d0">512 test reviews</text>
+    <text x="34" y="94" font-size="26">GPT-2</text>
+    <rect x="182" y="76" width="616" height="20" rx="4" fill="#232b37"/>
+    <rect x="182" y="76" width="561.00" height="20" rx="4" fill="#ff5367"/>
+    <text x="924" y="94" text-anchor="end" font-family="Consolas, monospace" font-size="26" fill="#ff5367">0.1275</text>
+    <text x="34" y="148" font-size="26">T5-small</text>
+    <rect x="182" y="130" width="616" height="20" rx="4" fill="#232b37"/>
+    <rect x="182" y="130" width="552.20" height="20" rx="4" fill="#ff9a82"/>
+    <text x="924" y="148" text-anchor="end" font-family="Consolas, monospace" font-size="26" fill="#ff9a82">0.1255</text>
+    <text x="34" y="202" font-size="26">Lead-16</text>
+    <rect x="182" y="184" width="616" height="20" rx="4" fill="#232b37"/>
+    <rect x="182" y="184" width="428.56" height="20" rx="4" fill="#94a4b8"/>
+    <text x="924" y="202" text-anchor="end" font-family="Consolas, monospace" font-size="26" fill="#94a4b8">0.0974</text>
+  </g>
+</svg>
