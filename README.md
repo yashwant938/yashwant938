@@ -5,9 +5,9 @@
 
 <p align="center">
   <strong><a href="https://yashwant-rana.vercel.app/">Portfolio ↗</a></strong> &nbsp; · &nbsp;
-  <a href="#selected-work">Projects</a> &nbsp; · &nbsp;
-  <a href="#open-source">Open&nbsp;source</a> &nbsp; · &nbsp;
-  <a href="#interactive-labs">Labs</a> &nbsp; · &nbsp;
+  <a href="#user-content-selected-work">Projects</a> &nbsp; · &nbsp;
+  <a href="#user-content-open-source">Open&nbsp;source</a> &nbsp; · &nbsp;
+  <a href="#user-content-interactive-labs">Labs</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/yash-rana-3a7252265/">LinkedIn ↗</a>
 </p>
 
@@ -19,7 +19,7 @@ You can [trace a linker fix from bug to patch](https://github.com/qualcomm/eld/p
 
 ### [Review Lab · GPT-2 and T5 summarization](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107)
 
-A customer praised a syrup **pump**. Both models wrote “Great syrup.” Both models changed the product and still scored twice as high as the first 16 words of the review on title overlap (0.50 vs. 0.25 ROUGE-L F1).
+A customer praised a syrup **pump**. Both models wrote “Great syrup.” They changed the product, yet scored **0.50** on ROUGE-L F1. Copying the first 16 words kept the product right and scored just **0.25**.
 
 I fine-tuned both models on **6,000 Amazon reviews** and built an explorer for **1,536 predictions**. Open it on the pump example, inspect the evidence, then write a title of your own and watch the scores change.
 
@@ -148,4 +148,4 @@ I fixed two cases where valid values disappeared in transit. The Hugging Face in
 
 ---
 
-**Yashwant Singh Rana** &nbsp; · &nbsp; [Portfolio ↗](https://yashwant-rana.vercel.app/) &nbsp; · &nbsp; [Connect on LinkedIn ↗](https://www.linkedin.com/in/yash-rana-3a7252265/) &nbsp; · &nbsp; [Back to projects ↑](#selected-work)
+**Yashwant Singh Rana** &nbsp; · &nbsp; [Portfolio ↗](https://yashwant-rana.vercel.app/) &nbsp; · &nbsp; [Connect on LinkedIn ↗](https://www.linkedin.com/in/yash-rana-3a7252265/) &nbsp; · &nbsp; [Back to projects ↑](#user-content-selected-work)
