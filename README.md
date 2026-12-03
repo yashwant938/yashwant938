@@ -23,9 +23,11 @@ I work on **compilers, retrieval systems, and applied machine learning**. At **I
 
 ### [GPT-2 & T5 Review Summarization](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107)
 
-I built a reproducible pipeline to fine-tune and compare **GPT-2 and T5-small on 6,000 Amazon Fine Food Reviews**. I tested whether the models could write titles that matched the original review titles while preserving details a shopper would care about.
+**[Download Review Lab (ZIP) ↗](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/raw/refs/heads/main/demo/review-lab.zip)** · [Three-minute walkthrough](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/blob/main/WALKTHROUGH.md) · [Run both models locally](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/blob/main/WALKTHROUGH.md#run-a-new-review-through-both-models)
 
-On **512 held-out reviews**, both models scored higher on ROUGE-L F1 than a baseline that copied the first 16 words. The paired analysis found no clear winner between GPT-2 and T5-small.
+I fine-tuned GPT-2 and T5-small on **6,000 Amazon Fine Food Reviews** and built an offline explorer for **1,536 predictions**. Extract the ZIP and open `review-lab.html`. Search reviews, inspect claim evidence, or write your own title and see both ROUGE scores change.
+
+On **512 held-out reviews**, both models beat the first-16-words baseline on average ROUGE-L F1. GPT-2 scored higher on **87** reviews, T5-small on **88**, and they tied on **337**. The paired analysis found no clear winner.
 
 [![Test ROUGE-L F1 on 512 reviews. GPT-2 scored 0.1275, T5-small 0.1255, and lead-16 0.0974.](./assets/projects/review-benchmark.svg)](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/blob/main/results/t5-comparison/REPORT.md)
 
@@ -48,10 +50,11 @@ On **512 held-out reviews**, both models scored higher on ROUGE-L F1 than a base
 <details>
 <summary><strong>Training decisions, statistical checks, and reproducibility</strong></summary>
 
+- **New inputs.** The Python CLI verifies local checkpoint hashes, generates three candidate titles, and reports whether the input was truncated. An optional reference enables scoring after generation. The browser demo uses saved predictions.
 - **Training on a laptop GPU.** Both models saw the same training examples over two epochs and 750 optimizer steps. T5-small trained in about **6.4 minutes** on an RTX 4050 Laptop GPU using BF16 mixed precision.
 - **Choosing how to generate titles.** I used **512 validation reviews** to select the T5 checkpoint and decoding strategy. Greedy decoding scored **0.1347** ROUGE-L F1 versus **0.1311** for four-beam search, so I kept greedy decoding for the final test.
 - **Checking the apparent lead.** I used **2,000 paired bootstrap resamples**. The 95% interval for the T5-minus-GPT-2 difference ran from **−0.0196 to +0.0156**. It included zero, and each model had only one training run.
-- **Making the run repeatable.** I saved the split manifest and reloadable checkpoints, verified T5 checkpoint hashes, and added safeguards so interrupted evaluation can resume only with matching inputs and configuration. The project has **22 passing offline tests**.
+- **Making the run repeatable.** I saved the split manifest and reloadable checkpoints, verified T5 checkpoint hashes, and added safeguards so interrupted evaluation can resume only with matching inputs and configuration. The project has **28 passing offline Python tests**. Browser checks compare both metrics against all 1,536 saved predictions.
 
 [Inspect the audit annotations](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/blob/main/results/t5-comparison/audit_annotations.json) · [View the split manifest](https://github.com/yashwant938/CSE508_Winter2024_A4_MT23107/blob/main/results/t5-comparison/protocol/manifest.json)
 
